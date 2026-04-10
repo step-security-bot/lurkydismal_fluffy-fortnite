@@ -11,7 +11,12 @@ jobs:
     name: Run Benchmarks
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3.6.0
+    - name: Harden the runner (Audit all outbound calls)
+      uses: step-security/harden-runner@f808768d1510423e83855289c910610ca9b43176 # v2.17.0
+      with:
+        egress-policy: audit
+
+    - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # v3.6.0
       with:
         submodules: 'recursive'
     - name: Get Engine version
@@ -21,7 +26,7 @@ jobs:
         echo "::set-output name=out::$(git rev-parse HEAD)"
       id: engine_version
     - name: Run script on centcomm
-      uses: appleboy/ssh-action@master
+      uses: appleboy/ssh-action@90162d1e4396c5c4b7671d60cae550a8b1ae1d0b # master
       with:
         host: centcomm.spacestation14.io
         username: robust-benchmark-runner

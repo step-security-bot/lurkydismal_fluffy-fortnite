@@ -1,0 +1,91 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /BuildChecker
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Benchmarks
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Client
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.IntegrationTests
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.MapRenderer
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Packaging
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.PatreonParser
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Replay
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Server.Database
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Server
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Shared.Database
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Shared
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Tests
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.Tools
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Content.YAMLLinter
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /Pow3r
+    schedule:
+      interval: daily
