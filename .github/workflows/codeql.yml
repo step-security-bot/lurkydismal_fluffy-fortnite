@@ -14,8 +14,20 @@ name: "CodeQL Advanced"
 on:
   push:
     branches: [ "main" ]
+    paths:
+      - "**"
+      - "!.github/**"
+      - "!.run/**"
+      - "!.vscode/**"
+      - ".github/workflows/codeql.yml"
   pull_request:
     branches: [ "main" ]
+    paths:
+      - "**"
+      - "!.github/**"
+      - "!.run/**"
+      - "!.vscode/**"
+      - ".github/workflows/codeql.yml"
   schedule:
     - cron: '36 4 * * 6'
 
